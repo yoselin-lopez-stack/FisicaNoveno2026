@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astro-Circuitos | Academia de Física Espacial y Electrodinámica</title>
+    <meta name="description" content="Portal interactivo para tripulantes de 9° grado. Explora los secretos del cosmos a través de la corriente eléctrica, manualidades Astro-Craft y simuladores galácticos.">
+    <meta name="author" content="Docente Yoselin López Restrepo">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Orbitron for futuristic titles, Inter for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome icons for a premium look -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Starry background container -->
+    <div id="stars-container"></div>
+    <div id="nebula-overlay"></div>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-logo">
+            <img src="imagenes/2.png" alt="Escudo Hillside" id="school-logo">
+            <div class="logo-text">
+                <span class="logo-title">ASTRO-CIRCUITOS</span>
+                <span class="logo-sub">Hillside International School</span>
+            </div>
+        </div>
+        <nav class="nav-menu">
+            <button class="nav-btn active" data-tab="tab-home"><i class="fa-solid fa-shuttle-space"></i> Base de Lanzamiento</button>
+            <button class="nav-btn" data-tab="tab-pact"><i class="fa-solid fa-compass-drafting"></i> Protocolo de Vuelo</button>
+            <button class="nav-btn" data-tab="tab-missions"><i class="fa-solid fa-map-location-dot"></i> Mapa de Misiones</button>
+            <button class="nav-btn" data-tab="tab-simulators"><i class="fa-solid fa-gauge-high"></i> Simuladores</button>
+            <button class="nav-btn" data-tab="tab-gallery"><i class="fa-solid fa-images"></i> Registro Visual</button>
+            <button class="nav-btn" data-tab="tab-rubric"><i class="fa-solid fa-clipboard-check"></i> Radar de Evaluación</button>
+        </nav>
+        <div class="audio-control">
+            <button id="music-toggle" class="audio-btn" title="Activar música de fondo espacial">
+                <i class="fa-solid fa-volume-xmark"></i>
+                <span class="audio-status">Sonido OFF</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-content">
+
+        <!-- TAB 1: HOME (Base de Lanzamiento) -->
+        <section id="tab-home" class="tab-panel active">
+            <div class="hero-section">
+                <div class="hero-badge"><i class="fa-solid fa-star"></i> Misión 2026 - Grado 9° | Física</div>
+                <h1 class="hero-title">¡BIENVENIDOS TRIPULANTES DE LA NAVE ASTRO-CIRCUITOS!</h1>
+                <p class="hero-subtitle">
+                    ¿Estás listo para navegar por los misterios del cosmos? En este año lectivo no solo memorizaremos fórmulas frías sobre electrones; aprenderemos las leyes fundamentales de la electrodinámica para **encender nuestras propias estrellas** en maquetas de domos lunares, sondas y constelaciones brillantes.
+                </p>
+                <div class="quote-card">
+                    <p class="quote-text">“No solo enseñamos fórmulas que describen el paso de los electrones; enseñamos a los estudiantes a encender sus propias estrellas.”</p>
+                    <cite class="quote-author">— Modelo Pedagógico Astro-Circuitos</cite>
+                </div>
+            </div>
+
+            <!-- Pillars Grid -->
+            <div class="grid-container">
+                <div class="card card-glow">
+                    <div class="card-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+                    <h3>Comandante de Misión</h3>
+                    <p><strong>Docente: Yoselin López Restrepo</strong><br>Especialista en Didáctica de la Física y Divulgación de la Astronomía. Tu guía en esta expedición.</p>
+                </div>
+                <div class="card card-glow">
+                    <div class="card-icon"><i class="fa-solid fa-user-group"></i></div>
+                    <h3>Tu Escuadrón</h3>
+                    <p>Trabajaremos en equipos estables de investigación. Cada miembro tiene un rol clave en el diseño de circuitos y manualidades estéticas.</p>
+                </div>
+                <div class="card card-glow">
+                    <div class="card-icon"><i class="fa-solid fa-paint-brush"></i></div>
+                    <h3>El Enfoque STEAM</h3>
+                    <p>Fusión de Ciencia y Arte. Expresamos el conocimiento a través del diseño visual, texturas y costuras electrónicas sobre lienzo y madera.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 2: PACTO PEDAGÓGICO (Protocolo de Vuelo) -->
+        <section id="tab-pact" class="tab-panel">
+            <h2 class="panel-title"><i class="fa-solid fa-compass-drafting"></i> Protocolo de Vuelo (Normas de Convivencia y Bitácora)</h2>
+            <p class="panel-subtitle">Para que nuestra nave no se desvíe de su curso, todos los tripulantes deben comprometerse con el siguiente código espacial.</p>
+
+            <div class="pact-grid">
+                <div class="pact-card">
+                    <h3><i class="fa-solid fa-clock"></i> La Regla de los 5 Minutos</h3>
+                    <p>Al cruzar la escotilla del salón, se presentará en el tablero la agenda del día. Durante los primeros 5 minutos rige una regla estricta de absoluto silencio y atención para absorber el mapa teórico del día.</p>
+                </div>
+                <div class="pact-card">
+                    <h3><i class="fa-solid fa-book-journal-whills"></i> Bitácora Galáctica Obligatoria</h3>
+                    <p>No usamos cuadernos aburridos. Cada cadete lleva un diario de campo decorado artísticamente con sus apuntes, bocetos de circuitos y cálculos matemáticos.</p>
+                </div>
+                <div class="pact-card">
+                    <h3><i class="fa-solid fa-palette"></i> Código de Color de Energía</h3>
+                    <p>Es obligatorio colorear los diagramas en tu Bitácora respetando la física eléctrica:</p>
+                    <ul class="color-list">
+                        <li><span class="color-indicator color-red"></span> <strong>Color Rojo:</strong> Polaridad Positiva (+) y líneas de potencial alto.</li>
+                        <li><span class="color-indicator color-blue"></span> <strong>Color Azul:</strong> Polaridad Negativa (-) y líneas de retorno (tierra).</li>
+                    </ul>
+                </div>
+                <div class="pact-card">
+                    <h3><i class="fa-solid fa-circle-nodes"></i> Criterio de Operabilidad Total</h3>
+                    <p>Una maqueta hermosa que no enciende eléctricamente tiene calificación de 1.0. El diseño artístico debe estar respaldado por la física y las leyes de Kirchhoff en pleno funcionamiento.</p>
+                </div>
+            </div>
+
+            <div class="pact-callout">
+                <p><strong><i class="fa-solid fa-circle-exclamation"></i> Pacto Pedagógico de Aula:</strong> <em>"En esta clase nos queremos y nos apoyamos como una constelación de apoyo, pero trabajamos con la precisión matemática de un reloj de la NASA."</em></p>
+            </div>
+        </section>
+
+        <!-- TAB 3: MISSIONS (Mapa de Misiones) -->
+        <section id="tab-missions" class="tab-panel">
+            <h2 class="panel-title"><i class="fa-solid fa-map-location-dot"></i> Cuadrante del Año Escolar: Las 4 Grandes Misiones</h2>
+            <p class="panel-subtitle">Haz clic en cada misión para ver los secretos y conocimientos que debemos desbloquear.</p>
+
+            <!-- Mission Navigator -->
+            <div class="mission-navigator">
+                <button class="mission-tab-btn active" data-mission="mission-1">Misión 1: Luz y Espectros</button>
+                <button class="mission-tab-btn" data-mission="mission-2">Misión 2: Conexiones Estelares</button>
+                <button class="mission-tab-btn" data-mission="mission-3">Misión 3: Exploración Sondas</button>
+                <button class="mission-tab-btn" data-mission="mission-4">Misión 4: Energía del Futuro</button>
+            </div>
+
+            <!-- Mission Contents -->
+            <div class="mission-container">
+                <!-- Mission 1 -->
+                <div id="mission-1" class="mission-panel active">
+                    <div class="mission-header-info">
+                        <span class="mission-duration"><i class="fa-solid fa-calendar-days"></i> Periodo 1 (10 Semanas)</span>
+                        <h3>Descifrando el Código de la Luz</h3>
+                    </div>
+                    <p class="mission-desc">Estudiaremos cómo los astrofísicos descifran las propiedades físicas y químicas de las estrellas lejanas analizando la radiación que emiten a través del espacio.</p>
+                    
+                    <div class="mission-details">
+                        <div class="detail-block">
+                            <h4><i class="fa-solid fa-atom"></i> Temas de Estudio</h4>
+                            <ul>
+                                <li>Física de Ondas: Amplitud, frecuencia ($f$), longitud de onda ($\lambda$).</li>
+                                <li>Relación Cuántica de Planck-Einstein ($E = h \cdot f$).</li>
+                                <li>El Espectro Electromagnético y la banda de luz visible.</li>
+                                <li>Radiación Térmica y Espectroscopía (Leyes de Kirchhoff estelares).</li>
+                            </ul>
+                        </div>
+                        <div class="detail-block">
+                            <h4><i class="fa-solid fa-screwdriver-wrench"></i> Proyecto Astro-Craft</h4>
+                            <div class="project-badge">Infografía Gigante del Espectro Estelar</div>
+                            <p>Creación grupal de una infografía gigante texturizada, utilizando pintura fluorescente para simular el análisis espectral de las estrellas en telescopios de alta potencia.</p>
+                        </div>
+                    </div>
+
+                    <!-- Guías y Contenido de la Clase Section -->
+                    <div class="mission-resources">
+                        <h4 class="resources-subtitle"><i class="fa-solid fa-book-open"></i> Guías y Contenido de la Clase</h4>
+                        <div class="resources-grid">
+                            <!-- PDF Document Download & Preview -->
+                            <div class="resource-card card-glow">
+                                <h5>Guía de Aprendizaje - Misión 1</h5>
+                                <p>Descarga el material oficial de estudio y sigue las instrucciones para tu Bitácora Galáctica.</p>
+                                <div class="pdf-preview-container">
+                                    <iframe src="Guias de trabajo/Guía de Aprendizaje Misión 1.pdf" width="100%" height="450px" style="border: 1px solid var(--border-color); border-radius: 8px;"></iframe>
+                                </div>
+                                <a href="Guias de trabajo/Guía de Aprendizaje Misión 1.pdf" download class="download-resource-btn">
+                                    <i class="fa-solid fa-download"></i> Descargar Guía Misión 1 (PDF)
+                                </a>
+                            </div>
+                            
+                            <!-- Infograma Display -->
+                            <div class="resource-card card-glow">
+                                <h5>Infograma: Física y Estrellas</h5>
+                                <p>Explora el infograma sobre el espectro y la física estelar. Haz clic en la imagen para abrirla en alta resolución.</p>
+                                <div class="infogram-preview-container">
+                                    <a href="Presentaciones/Misión_educativa__física_y_estrellas.png" target="_blank" title="Abrir infograma en alta resolución">
+                                        <img src="Presentaciones/Misión_educativa__física_y_estrellas.png" alt="Infograma Física y Estrellas" class="infogram-image-view">
+                                    </a>
+                                </div>
+                                <a href="Presentaciones/Misión_educativa__física_y_estrellas.png" download class="download-resource-btn">
+                                    <i class="fa-solid fa-download"></i> Descargar Infograma (Alta Res.)
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mission 2 -->
+                <div id="mission-2" class="mission-panel">
+                    <div class="mission-header-info">
+                        <span class="mission-duration"><i class="fa-solid fa-calendar-days"></i> Periodo 2 (10 Semanas)</span>
+                        <h3>Circuitos y Constelaciones de Corriente Continua</h3>
+                    </div>
+                    <p class="mission-desc">Aprenderemos a controlar el flujo de electrones en el papel y el lienzo, mapeando las estrellas clásicas con corrientes de baja tensión.</p>
+                    
+                    <div class="mission-details">
+                        <div class="detail-block">
+                            <h4><i class="fa-solid fa-atom"></i> Temas de Estudio</h4>
+                            <ul>
+                                <li>Carga, Voltaje ($V$), Corriente ($I$) y Resistencia ($R$).</li>
+                                <li>Modelación Matemática de la Ley de Ohm ($V = I \cdot R$).</li>
+                                <li>Circuitos Serie, Paralelo y Mixtos con diodos LED.</li>
+                                <li>Astronomía Observacional: Constelaciones y magnitud estelar.</li>
+                                <li>Dibujo de circuitos sobre papel (Paper Electronics) usando cinta conductora de cobre.</li>
+                            </ul>
+                        </div>
+                        <div class="detail-block">
+                            <h4><i class="fa-solid fa-screwdriver-wrench"></i> Proyecto Astro-Craft</h4>
+                            <div class="project-badge">Constelación Brillante</div>
+                            <p>Construcción de un mapa celeste funcional sobre lienzo o madera con hilos de cobre y diodos LED que simulan las diferentes magnitudes estelares de una constelación real.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mission 3 -->
+                <div id="mission-3" class="mission-panel">
+                    <div class="mission-header-info">
+                        <span class="mission-duration"><i class="fa-solid fa-calendar-days"></i> Periodo 3 (10 Semanas)</span>
+                        <h3>Sistemas Mixtos y Automatización de Rovers</h3>
+                    </div>
+                    <p class="mission-desc">Analizaremos la complejidad de la instrumentación científica aeroespacial simulando circuitos de control para sondas interplanetarias y Rovers marcianos.</p>
+                    
+                    <div class="mission-details">
+                        <div class="detail-block">
+                            <h4><i class="fa-solid fa-atom"></i> Temas de Estudio</h4>
+                            <ul>
+                                <li>Análisis de circuitos mixtos y resistencia equivalente.</li>
+                                <li>Divisores de tensión e interruptores mecánicos.</li>
+                                <li>Sensores activos: Fotorresistencias (LDR) y condensadores.</li>
+                                <li>Análisis de misiones históricas (Cassini, Voyager, Perseverance) y telemetría.</li>
+                            </ul>
+                        </div>
+                        <div class="detail-block">
+                            <h4><i class="fa-solid fa-screwdriver-wrench"></i> Proyecto Astro-Craft</h4>
+                            <div class="project-badge">Sonda Exploradora a Escala</div>
+                            <p>Maqueta interactiva de un satélite artificial que enciende o apaga sus subsistemas electrónicos en respuesta a los cambios de la luz ambiental usando sensores LDR.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mission 4 -->
+                <div id="mission-4" class="mission-panel">
+                    <div class="mission-header-info">
+                        <span class="mission-duration"><i class="fa-solid fa-calendar-days"></i> Periodo 4 (10 Semanas)</span>
+                        <h3>Energía Cósmica y Domos Lunares</h3>
+                    </div>
+                    <p class="mission-desc">Estudiaremos el Sol como un gran reactor de fusión nuclear y modelaremos la autosuficiencia energética para la colonización espacial.</p>
+                    
+                    <div class="mission-details">
+                        <div class="detail-block">
+                            <h4><i class="fa-solid fa-atom"></i> Temas de Estudio</h4>
+                            <ul>
+                                <li>El Sol: Fusión termonuclear, viento solar y magnetósferas.</li>
+                                <li>Física de la Célula Solar Fotovoltaica (Semiconductores).</li>
+                                <li>Leyes de Kirchhoff para circuitos de mallas complejos.</li>
+                                <li>Potencia y disipación térmica ($P = V \cdot I$) y eficiencia del circuito.</li>
+                            </ul>
+                        </div>
+                        <div class="detail-block">
+                            <h4><i class="fa-solid fa-screwdriver-wrench"></i> Proyecto Astro-Craft</h4>
+                            <div class="project-badge">Gran Domo Solar Lunar</div>
+                            <p>Maqueta interactiva de una base lunar habitable autosuficiente alimentada por celdas fotovoltaicas reales de baja potencia, demostrando optimización de recursos energéticos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 4: SIMULATORS (Laboratorio de Simuladores) -->
+        <section id="tab-simulators" class="tab-panel">
+            <h2 class="panel-title"><i class="fa-solid fa-microchip"></i> Laboratorio de Simulación Interactiva</h2>
+            <p class="panel-subtitle">Interactúa con los controles para ver la física en acción y calcular las órbitas de tus proyectos.</p>
+
+            <div class="sim-grid">
+                <!-- Simulator 1: Planck-Einstein -->
+                <div class="sim-card card-glow">
+                    <div class="sim-card-header">
+                        <h3><i class="fa-solid fa-wave-square"></i> Fotones y Energía Estelar</h3>
+                        <p class="sim-card-desc">Calcula la energía de un fotón ($E = h \cdot f$) según su longitud de onda ($\lambda$) o frecuencia ($f$).</p>
+                    </div>
+                    <div class="sim-body">
+                        <div class="input-group">
+                            <label for="planck-wavelength">Longitud de onda ($\lambda$ en nanómetros):</label>
+                            <input type="range" id="planck-wavelength" min="380" max="750" value="550">
+                            <span class="range-value"><span id="val-wavelength">550</span> nm</span>
+                        </div>
+                        
+                        <div class="results-box">
+                            <div class="result-line">Frecuencia ($f$): <span id="res-frequency" class="highlight">5.45 &times; 10<sup>14</sup> Hz</span></div>
+                            <div class="result-line">Energía ($E$): <span id="res-energy" class="highlight">3.61 &times; 10<sup>-19</sup> J</span> (<span id="res-energy-ev" class="highlight">2.25 eV</span>)</div>
+                        </div>
+
+                        <div class="photon-display">
+                            <span>Espectro del Fotón:</span>
+                            <div id="photon-color-preview"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulator 2: Ley de Ohm y Protección LED -->
+                <div class="sim-card card-glow">
+                    <div class="sim-card-header">
+                        <h3><i class="fa-solid fa-bolt"></i> Protector de Diodos LED</h3>
+                        <p class="sim-card-desc">Diseña tu circuito de constelación. Calcula la resistencia de protección para no quemar tu LED.</p>
+                    </div>
+                    <div class="sim-body">
+                        <div class="input-group">
+                            <label for="ohm-voltage">Voltaje de Batería ($V$):</label>
+                            <input type="range" id="ohm-voltage" min="3" max="24" step="1" value="9">
+                            <span class="range-value"><span id="val-voltage">9</span> V</span>
+                        </div>
+                        <div class="input-group">
+                            <label for="ohm-led-color">Color de LED (Caída de Tensión $V_d$):</label>
+                            <select id="ohm-led-color">
+                                <option value="1.8">Rojo (1.8 V)</option>
+                                <option value="2.0">Amarillo (2.0 V)</option>
+                                <option value="2.2">Verde (2.2 V)</option>
+                                <option value="3.2" selected>Azul (3.2 V)</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label for="ohm-resistor">Resistencia de Protección ($R$ en $\Omega$):</label>
+                            <input type="number" id="ohm-resistor" value="330" min="10" max="2000">
+                        </div>
+
+                        <div class="circuit-tester">
+                            <div id="led-indicator" class="led-off"></div>
+                            <div id="circuit-status-text">LED Apagado</div>
+                        </div>
+
+                        <div class="results-box">
+                            <div class="result-line">Corriente calculada ($I$): <span id="res-current" class="highlight">17.6 mA</span></div>
+                            <div class="result-line">Estado del LED: <span id="res-led-status" class="status-safe">Seguro (I &lt; 20mA)</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulator 3: Resistencia Equivalente -->
+                <div class="sim-card card-glow">
+                    <div class="sim-card-header">
+                        <h3><i class="fa-solid fa-network-wired"></i> Resistencia Equivalente</h3>
+                        <p class="sim-card-desc">Une las resistencias en tu mapa celeste y calcula la resistencia equivalente del circuito.</p>
+                    </div>
+                    <div class="sim-body">
+                        <div class="input-group">
+                            <label for="req-r1">Resistencia 1 ($R_1$ en $\Omega$):</label>
+                            <input type="number" id="req-r1" value="100" min="1">
+                        </div>
+                        <div class="input-group">
+                            <label for="req-r2">Resistencia 2 ($R_2$ en $\Omega$):</label>
+                            <input type="number" id="req-r2" value="220" min="1">
+                        </div>
+                        <div class="input-group">
+                            <label>Configuración:</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="req-type" value="series" checked> Serie</label>
+                                <label><input type="radio" name="req-type" value="parallel"> Paralelo</label>
+                            </div>
+                        </div>
+
+                        <div class="results-box">
+                            <div class="result-line">Fórmula: <span id="res-req-formula" class="formula-text">R_eq = R_1 + R_2</span></div>
+                            <div class="result-line">Resistencia Equivalente: <span id="res-req-value" class="highlight">320 &Omega;</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulator 4: Panel Solar Lunar -->
+                <div class="sim-card card-glow">
+                    <div class="sim-card-header">
+                        <h3><i class="fa-solid fa-solar-panel"></i> Generador Solar en la Luna</h3>
+                        <p class="sim-card-desc">Ajusta el ángulo del sol sobre los paneles de tu Domo Lunar para maximizar la potencia generada.</p>
+                    </div>
+                    <div class="sim-body">
+                        <div class="input-group">
+                            <label for="solar-angle">Ángulo de Radiación Solar (grados):</label>
+                            <input type="range" id="solar-angle" min="0" max="90" value="45">
+                            <span class="range-value"><span id="val-angle">45</span>°</span>
+                        </div>
+                        <div class="input-group">
+                            <label for="solar-area">Área del Panel Solar ($A$ en m²):</label>
+                            <input type="range" id="solar-area" min="0.1" max="2.0" step="0.1" value="0.5">
+                            <span class="range-value"><span id="val-area">0.5</span> m²</span>
+                        </div>
+
+                        <div class="solar-panel-view">
+                            <div id="sun-ray-model">
+                                <div id="sun-element"></div>
+                                <div id="panel-element"></div>
+                            </div>
+                        </div>
+
+                        <div class="results-box">
+                            <div class="result-line">Eficiencia Teórica: <span id="res-solar-eff" class="highlight">22%</span></div>
+                            <div class="result-line">Potencia Generada: <span id="res-solar-power" class="highlight">77.7 W</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 5: GALLERY (Registro Visual) -->
+        <section id="tab-gallery" class="tab-panel">
+            <h2 class="panel-title"><i class="fa-solid fa-images"></i> Evidencias en Órbita: Galería de Manualidades Astro-Craft</h2>
+            <p class="panel-subtitle">Imágenes capturadas durante el vuelo de exploración y la construcción de maquetas por nuestros tripulantes.</p>
+
+            <div class="gallery-wrapper">
+                <div class="gallery-main-view">
+                    <button class="slider-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="gallery-image-container">
+                        <img id="gallery-active-img" src="imagenes/3.jfif" alt="Evidencia de clase">
+                        <div class="gallery-caption" id="gallery-active-caption">Cargando imagen...</div>
+                    </div>
+                    <button class="slider-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                
+                <div class="gallery-thumbnails" id="gallery-thumbs">
+                    <!-- Thumbnails generated dynamically by app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 6: RUBRIC (Radar de Evaluación) -->
+        <section id="tab-rubric" class="tab-panel">
+            <h2 class="panel-title"><i class="fa-solid fa-clipboard-check"></i> Radar de Evaluación: Rúbrica Integradora</h2>
+            <p class="panel-subtitle">Calcula y evalúa de manera transparente la salud académica de tus proyectos estelares "Astro-Craft".</p>
+
+            <div class="rubric-calculator card-glow">
+                <h3>Calculadora de Rúbrica de Proyecto</h3>
+                <p>Selecciona tu nivel de desempeño en cada criterio para estimar tu nota galáctica final.</p>
+                
+                <div class="rubric-criteria">
+                    <div class="criteria-row">
+                        <div class="criteria-info">
+                            <strong>1. Rigurosidad Científica y Cálculos</strong>
+                            <p>Uso de la Ley de Ohm y justificación matemática de las resistencias.</p>
+                        </div>
+                        <div class="criteria-options">
+                            <select id="rubric-c1" class="rubric-select">
+                                <option value="2.0">Bajo (1.0 - 3.2): Cálculos ausentes o con errores graves.</option>
+                                <option value="4.0" selected>Básico/Alto (3.3 - 4.5): Cálculos correctos y coherentes.</option>
+                                <option value="5.0">Superior (4.6 - 5.0): Cálculos impecables, comprobados con multímetro.</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="criteria-row">
+                        <div class="criteria-info">
+                            <strong>2. Funcionamiento Técnico</strong>
+                            <p>El circuito debe encender, sin cortocircuitos y conexiones estables.</p>
+                        </div>
+                        <div class="criteria-options">
+                            <select id="rubric-c2" class="rubric-select">
+                                <option value="2.0">Bajo (1.0 - 3.2): No enciende, cortocircuitos o conexiones inestables.</option>
+                                <option value="4.0" selected>Básico/Alto (3.3 - 4.5): Funciona consistente, encienden todos los LEDs.</option>
+                                <option value="5.0">Superior (4.6 - 5.0): Circuito impecable, soldadura limpia o cobre conductivo.</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="criteria-row">
+                        <div class="criteria-info">
+                            <strong>3. Diseño Visual y Creatividad (STEAM)</strong>
+                            <p>Presentación estética, limpieza, color y alineación con el mapa estelar.</p>
+                        </div>
+                        <div class="criteria-options">
+                            <select id="rubric-c3" class="rubric-select">
+                                <option value="2.0">Bajo (1.0 - 3.2): Carece de color, sucio, sin relación con el mapa.</option>
+                                <option value="4.0" selected>Básico/Alto (3.3 - 4.5): Organizado, estético y etiquetado claro.</option>
+                                <option value="5.0">Superior (4.6 - 5.0): Pieza artística de exposición, uso sublime de texturas.</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="criteria-row">
+                        <div class="criteria-info">
+                            <strong>4. Estructura y Organización del Trabajo</strong>
+                            <p>Uso de la Bitácora Galáctica, puntualidad y trabajo en equipo.</p>
+                        </div>
+                        <div class="criteria-options">
+                            <select id="rubric-c4" class="rubric-select">
+                                <option value="2.0">Bajo (1.0 - 3.2): Desorganización, pérdida de tiempo/materiales.</option>
+                                <option value="4.0" selected>Básico/Alto (3.3 - 4.5): Bitácora al día, sigue protocolos, puntual.</option>
+                                <option value="5.0">Superior (4.6 - 5.0): Liderazgo positivo, orden absoluto, entrega anticipada.</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rubric-score-display">
+                    <div class="score-radial">
+                        <div class="score-value" id="final-grade-value">4.0</div>
+                        <div class="score-label">Nota Estimada</div>
+                    </div>
+                    <div class="score-verdict">
+                        <h4 id="grade-verdict-title">Rango Aceptable</h4>
+                        <p id="grade-verdict-desc">Tu proyecto va por buen camino estelar. Sigue puliendo los detalles técnicos para alcanzar el rango Superior.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Traditional Table Preview -->
+            <div class="table-container card-glow">
+                <h3>Matriz de Criterios Completa</h3>
+                <table class="rubric-table">
+                    <thead>
+                        <tr>
+                            <th>Criterio</th>
+                            <th>Bajo (1.0 - 3.2)</th>
+                            <th>Básico / Alto (3.3 - 4.5)</th>
+                            <th>Superior (4.6 - 5.0)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Cálculos Científicos</strong></td>
+                            <td>Sin cálculos o con errores severos. No justifica resistencias.</td>
+                            <td>Cálculos matemáticos correctos aplicados a la Ley de Ohm.</td>
+                            <td>Cálculos impecables. Deduce caída de tensión y comprueba en vivo con multímetro.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Funcionamiento</strong></td>
+                            <td>No enciende. Cortocircuitos o cinta de aislar inadecuada.</td>
+                            <td>El circuito funciona consistentemente y encienden los LEDs.</td>
+                            <td>Impecable. Soldadura limpia, excelente conductividad y botones integrados.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Diseño Visual</strong></td>
+                            <td>Carece de color, limpieza y orden. Sin relación astronómica.</td>
+                            <td>Mapa celeste estético, coloreado y etiquetado claro.</td>
+                            <td>Pieza artística digna de exposición. Uso excelente de color, relieve y texturas.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Organización</strong></td>
+                            <td>Muestra desorganización, pérdida de material o retrasos.</td>
+                            <td>Mantiene bitácora al día y cumple protocolos de laboratorio.</td>
+                            <td>Liderazgo, orden absoluto de mesa, bitácora detallada paso a paso.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 - Astro-Circuitos. Diseñado para tripulantes de 9° Grado.</p>
+        <p>Hillside International School | Docente Yoselin López Restrepo</p>
+    </footer>
+
+    <!-- App Logic script -->
+    <script src="app.js"></script>
+</body>
+</html>
